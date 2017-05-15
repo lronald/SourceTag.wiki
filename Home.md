@@ -1,12 +1,12 @@
-Welcome to the SourceDocs wiki!
+### Welcome to the _SourceTag_ Wiki!
 
 # Abstract
-This technical documentation pertains to the development of the SourceDocs application. The SourceDocs software is a simple development tool for software developers to help generate documentation for their source code. Outlined in this document are the details of the various phases followed throughout this project.
+This technical documentation pertains to the development of the _SourceTag_ application. The software is a simple development tool for software developers to help generate documentation for their source code.
 
-# SourceDocs
-SourceDoc aims to eliminate the hardships of source code documentation, giving the developer confidence and making it easy to generate code based on written code. The software shall also be an easy-install, easy-operated application. 
+# _SourceTag_
+SourceTag aims to eliminate the hardships of source code documentation, giving the developer confidence and making it easy to generate code based on written code. The software shall also be an easy-install, easy-operated application. 
 
-# SourceDocs Features
+# Features
 1. Source documentation support for ALL programming languages (PHP, C#, etc.)
 2. Supports structured, and object-oriented style code structure.
 3. Generates documentation in HTML format, Text Format, PDF Format.
