@@ -1,0 +1,1 @@
+SourceTag is currently being licensed under the GNU Public License 3.0. 
