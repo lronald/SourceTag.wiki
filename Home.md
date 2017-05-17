@@ -1,4 +1,4 @@
-[[sourcetag_logo_1.png]]
+
 ### Welcome to the _SourceTag_ Wiki!
 
 # Abstract
